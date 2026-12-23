@@ -9,7 +9,7 @@ const phones = new Phones(json("../extension/lib/regions.json"));
 const digits = (text, region) => findNumbers(phones, text, region).found.map((number) => number.digits);
 
 test("one number, written in different ways", () => {
-  for (const written of ["01001234567", "0100 123 4567", "+20 100 123 4567", "00201001234567", "+20 (0)100-123-4567", "٠١٠٠١٢٣٤٥٦٧", "tel. 1001234567"]) {
+  for (const written of ["01001234567", "0100 123 4567", "+20 100 123 4567", "00201001234567", "+20 (0)100-123-4567", "٠١٠٠١٢٣٤٥٦٧", "tel. 1001234567", "هاتف: 1001234567", "رقم الموبايل: ١٠٠١٢٣٤٥٦٧"]) {
     assert.deepEqual(digits(`Call me: ${written}`, "EG"), ["201001234567"], written);
   }
 });
@@ -46,6 +46,10 @@ test("the line comes along, so that it is clear whose number it is", () => {
 test("dates, amounts, orders and codes are not phone numbers", () => {
   for (const text of [
     "Order 1001234567 was sent",
+    "Order number: 1520384756",
+    "طلبك رقم 1520384756 جاهز",
+    "عميلنا المحترم 1520384756",
+    "Hotel 1001234567",
     "Total 1,250,000.00 EGP",
     "2026-12-23 10:15:00",
     "23/12/2026 10:15",

@@ -8,7 +8,9 @@ const INVISIBLE = /[\u200b-\u200f\u202a-\u202e\u2060\u2066-\u2069\ufeff]/g;
 // A plus or a digit, then digits with the signs people put between them. Not inside a word, an amount or a code.
 const CANDIDATE = /(?<![\d\p{L}_.,/#@=&%-])(?:\+\s?)?\(?\d(?:[ \t\u00a0()./\u2010-\u2015-]{0,3}\d){6,16}(?![\d\p{L}_%@]|[.,/-]\d)/gu;
 
-const WORD = /(?:tel(?:e(?:fon|phone))?|phone|mob(?:ile?)?|cell|gsm|handy|portable|whats ?app|wa|call|ruf|appel\p{L}*|هاتف|تليفون|تلفون|موبايل|محمول|جوال|واتس ?ا?ب?|اتصل|رقم|ت|م)\s*(?:no\.?|number|nr\.?|:|\.|n°|\/)*\s*$/iu;
+// Words that say "this is a phone number". "Number" alone does not: orders and invoices have one too.
+const WORD =
+  /(?<!\p{L})(?:tel(?:e(?:fon|phone))?|phone|mob(?:ile?)?|cell|gsm|handy|portable|whats ?app|wa|call(?: me)?|ruf|appel\p{L}*|(?:ال|لل)?(?:هاتف|تليفون|تلفون|موبايل|محمول|جوال|واتس ?ا?ب?)(?:ي|نا)?|اتصل(?: بي| بنا)?|ت|م)\s*(?:number|no|nr|n°|on|at|على|[.:/])*\s*$/iu;
 
 const DATE = /^(?:\d{4}([-/.])\d{1,2}\1\d{1,2}|\d{1,2}([-/.])\d{1,2}\2\d{4})\b/;
 
