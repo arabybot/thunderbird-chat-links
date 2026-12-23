@@ -1,0 +1,13 @@
+From: Mona Adel <mona@example.com>
+To: Karim <karim@example.org>
+Subject: Your order is ready
+Date: Wed, 23 Dec 2026 11:20:00 +0200
+Message-ID: <order@example.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><head><style>p{margin:0 0 12px}</style></head><body style="font-family:sans-serif">
+<p>Hello Karim,</p>
+<p>Your order 1520384756 is ready. You can pass by any day from 10 to 5, or tell us where to send it.</p>
+<p>Best regards,<br><b>Mona Adel</b><br>Bright Paper, Cairo<br>Mobile: 0100 123 4567<br>Office: 02 2735 1234<br>Riyadh branch: +966 50 123 4567<br><a href="https://wa.me/971501234567">Dubai branch</a></p>
+</body></html>

@@ -1,0 +1,63 @@
+{
+  "extName": {
+    "message": "Chat Links for WhatsApp"
+  },
+  "extDescription": {
+    "message": "Findet die Telefonnummern in der geöffneten Nachricht und öffnet mit einem Klick einen WhatsApp-Chat. Die Nachricht wird auf Ihrem Computer gelesen und nirgendwohin gesendet."
+  },
+  "button": {
+    "message": "WhatsApp-Chat"
+  },
+  "heading": {
+    "message": "Telefonnummern in dieser Nachricht"
+  },
+  "open": {
+    "message": "Chat öffnen"
+  },
+  "copy": {
+    "message": "Link kopieren"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "mobile": {
+    "message": "$COUNTRY$, mobil",
+    "placeholders": {
+      "country": {
+        "content": "$1"
+      }
+    }
+  },
+  "other": {
+    "message": "$COUNTRY$, Festnetz oder andere",
+    "placeholders": {
+      "country": {
+        "content": "$1"
+      }
+    }
+  },
+  "country": {
+    "message": "Nummern ohne Ländervorwahl sind aus"
+  },
+  "choose": {
+    "message": "Land auswählen"
+  },
+  "needCountry": {
+    "message": "Diese Nachricht enthält Nummern ohne Ländervorwahl. Wählen Sie deren Land, um sie zu sehen."
+  },
+  "none": {
+    "message": "In dieser Nachricht steht keine Telefonnummer."
+  },
+  "message": {
+    "message": "Erste Nachricht (optional)"
+  },
+  "example": {
+    "message": "Hallo, ich schreibe Ihnen wegen Ihrer E-Mail."
+  },
+  "nothingSent": {
+    "message": "Es wird nichts gesendet, bevor Sie in WhatsApp auf Senden drücken."
+  },
+  "trouble": {
+    "message": "Diese Nachricht konnte nicht gelesen werden. Liegt sie auf dem Server, verbinden Sie sich und versuchen Sie es erneut."
+  }
+}

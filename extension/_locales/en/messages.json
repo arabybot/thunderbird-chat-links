@@ -1,0 +1,63 @@
+{
+  "extName": {
+    "message": "Chat Links for WhatsApp"
+  },
+  "extDescription": {
+    "message": "Finds the phone numbers in the message you are reading and opens a WhatsApp chat with one click. The message is read on your computer and is not sent anywhere."
+  },
+  "button": {
+    "message": "WhatsApp chat"
+  },
+  "heading": {
+    "message": "Phone numbers in this message"
+  },
+  "open": {
+    "message": "Open chat"
+  },
+  "copy": {
+    "message": "Copy link"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "mobile": {
+    "message": "$COUNTRY$, mobile",
+    "placeholders": {
+      "country": {
+        "content": "$1"
+      }
+    }
+  },
+  "other": {
+    "message": "$COUNTRY$, landline or other",
+    "placeholders": {
+      "country": {
+        "content": "$1"
+      }
+    }
+  },
+  "country": {
+    "message": "Numbers without a country code are from"
+  },
+  "choose": {
+    "message": "Choose a country"
+  },
+  "needCountry": {
+    "message": "This message has numbers without a country code. Choose their country to see them."
+  },
+  "none": {
+    "message": "There is no phone number in this message."
+  },
+  "message": {
+    "message": "First message (optional)"
+  },
+  "example": {
+    "message": "Hello, I am writing about your email."
+  },
+  "nothingSent": {
+    "message": "Nothing is sent until you press send in WhatsApp."
+  },
+  "trouble": {
+    "message": "This message could not be read. If it is stored online, connect and try again."
+  }
+}

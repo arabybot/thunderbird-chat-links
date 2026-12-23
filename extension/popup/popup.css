@@ -1,0 +1,161 @@
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#fff, #23222b);
+  --ink: light-dark(#1d1d24, #f2f2f5);
+  --soft: light-dark(#5a5a66, #b4b4c0);
+  --line: light-dark(#e2e2e8, #3c3b47);
+  --field: light-dark(#fff, #2d2c36);
+  --edge: light-dark(#8b8b98, #747382);
+  --go: light-dark(#0b6e4f, #5fd3a8);
+  --go-hover: light-dark(#075a40, #84e0bf);
+  --go-ink: light-dark(#fff, #0c2b20);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  width: 420px;
+  max-height: 560px;
+  overflow-y: auto;
+  background: var(--page);
+  color: var(--ink);
+  font: menu;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+h1 {
+  margin: 0;
+  padding: 16px 20px 6px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#state {
+  margin: 0;
+  padding: 4px 20px 12px;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+}
+
+li + li {
+  border-block-start: 1px solid var(--line);
+}
+
+li div {
+  flex: 1;
+  min-width: 0;
+}
+
+li div > * {
+  display: block;
+}
+
+.digits {
+  width: fit-content;
+  font-size: 16px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.kind,
+.line,
+small {
+  color: var(--soft);
+  font-size: 12px;
+}
+
+.line {
+  width: fit-content;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+button {
+  flex: none;
+  min-height: 32px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 13px;
+}
+
+.open {
+  background: var(--go);
+  color: var(--go-ink);
+  font-weight: 600;
+}
+
+.open:hover {
+  background: var(--go-hover);
+}
+
+.copy {
+  border-color: var(--line);
+  background: transparent;
+  color: var(--ink);
+}
+
+.copy:hover {
+  border-color: var(--edge);
+}
+
+:focus-visible {
+  outline: 2px solid var(--go);
+  outline-offset: 2px;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  margin-block-start: 4px;
+  padding: 14px 20px 18px;
+  border-block-start: 1px solid var(--line);
+}
+
+label > * {
+  display: block;
+}
+
+label > span {
+  margin-block-end: 4px;
+  font-size: 13px;
+}
+
+textarea,
+select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  background: var(--field);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+small {
+  margin-block-start: 4px;
+}

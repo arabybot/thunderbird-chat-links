@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Chat Links for WhatsApp</title>
+    <link rel="stylesheet" href="popup.css">
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <h1 data-text="heading"></h1>
+    <p id="state" role="status" hidden></p>
+    <ul id="numbers"></ul>
+    <form>
+      <label id="opening">
+        <span data-text="message"></span>
+        <textarea id="message" rows="2"></textarea>
+        <small data-text="nothingSent"></small>
+      </label>
+      <label>
+        <span data-text="country"></span>
+        <select id="country"></select>
+      </label>
+    </form>
+
+    <template id="number">
+      <li>
+        <div>
+          <bdi class="digits" dir="ltr"></bdi>
+          <span class="kind"></span>
+          <bdi class="line"></bdi>
+        </div>
+        <button type="button" class="open" data-text="open"></button>
+        <button type="button" class="copy" data-text="copy"></button>
+      </li>
+    </template>
+  </body>
+</html>

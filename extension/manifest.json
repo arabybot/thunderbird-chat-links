@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "description": "__MSG_extDescription__",
+  "version": "1.0.0",
+  "author": "ArabyBot",
+  "homepage_url": "https://arabybot.com/?lang=en",
+  "default_locale": "en",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chat-links@arabybot.com",
+      "strict_min_version": "128.0"
+    }
+  },
+  "permissions": ["messagesRead", "storage"],
+  "icons": {
+    "16": "icons/icon.svg",
+    "32": "icons/icon.svg",
+    "64": "icons/icon-64.png",
+    "128": "icons/icon-128.png"
+  },
+  "message_display_action": {
+    "default_title": "__MSG_button__",
+    "default_label": "__MSG_button__",
+    "default_popup": "popup/popup.html",
+    "theme_icons": [
+      { "light": "icons/button-light.svg", "dark": "icons/button-dark.svg", "size": 16 },
+      { "light": "icons/button-light.svg", "dark": "icons/button-dark.svg", "size": 32 }
+    ]
+  }
+}

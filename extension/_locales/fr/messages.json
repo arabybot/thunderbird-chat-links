@@ -1,0 +1,63 @@
+{
+  "extName": {
+    "message": "Chat Links for WhatsApp"
+  },
+  "extDescription": {
+    "message": "Trouve les numéros de téléphone du message que vous lisez et ouvre une discussion WhatsApp en un clic. Le message est lu sur votre ordinateur et n’est envoyé nulle part."
+  },
+  "button": {
+    "message": "Discussion WhatsApp"
+  },
+  "heading": {
+    "message": "Numéros de téléphone de ce message"
+  },
+  "open": {
+    "message": "Ouvrir"
+  },
+  "copy": {
+    "message": "Copier le lien"
+  },
+  "copied": {
+    "message": "Copié"
+  },
+  "mobile": {
+    "message": "$COUNTRY$, mobile",
+    "placeholders": {
+      "country": {
+        "content": "$1"
+      }
+    }
+  },
+  "other": {
+    "message": "$COUNTRY$, fixe ou autre",
+    "placeholders": {
+      "country": {
+        "content": "$1"
+      }
+    }
+  },
+  "country": {
+    "message": "Les numéros sans indicatif sont de"
+  },
+  "choose": {
+    "message": "Choisir un pays"
+  },
+  "needCountry": {
+    "message": "Ce message contient des numéros sans indicatif de pays. Choisissez leur pays pour les voir."
+  },
+  "none": {
+    "message": "Ce message ne contient aucun numéro de téléphone."
+  },
+  "message": {
+    "message": "Premier message (facultatif)"
+  },
+  "example": {
+    "message": "Bonjour, je vous écris au sujet de votre e-mail."
+  },
+  "nothingSent": {
+    "message": "Rien n’est envoyé avant que vous appuyiez sur Envoyer dans WhatsApp."
+  },
+  "trouble": {
+    "message": "Ce message n’a pas pu être lu. S’il est stocké en ligne, connectez-vous et réessayez."
+  }
+}
