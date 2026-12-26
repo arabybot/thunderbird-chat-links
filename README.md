@@ -35,4 +35,6 @@ The same links in a spreadsheet: [Chat Links for WhatsApp in LibreOffice Calc](h
 
 ---
 
+How the package is made, and how to write `regions.json` again byte for byte: [BUILD.md](BUILD.md).
+
 Made by [ArabyBot](https://arabybot.com/?lang=en), a platform that answers a business's WhatsApp, Instagram and Messenger customers. Written with the help of an AI assistant and tested in Thunderbird. MIT licence; `regions.json` comes from [libphonenumber](https://github.com/google/libphonenumber) (Apache License 2.0). WhatsApp is a trademark of Meta and Thunderbird one of the Mozilla Foundation. Neither has a part in this add-on.
